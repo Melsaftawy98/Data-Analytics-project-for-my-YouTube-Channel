@@ -5,7 +5,7 @@
 An end-to-end data analytics portfolio project analyzing multi-year YouTube creator performance data (**178.8K+ total views**, **2,287+ watch hours**, and **979.8K+ impressions**) to uncover content retention patterns, subscriber conversion drivers, and thumbnail CTR opportunities across gaming niches and video formats.
 
 ![Dashboard Overview](images/dashboard_overview.png)
-*(Replace with a screenshot of your main Power BI dashboard)*
+
 
 ---
 
@@ -46,7 +46,7 @@ Raw YouTube Studio exports contain summary rows, unpublished/unlisted test clips
 * **Multi-Page Deep Dive:** Includes performance breakdowns across content eras, video duration buckets, and CTR-vs-retention quadrant comparisons.
 
 ![Filtered Niche View](images/dashboard_filtered.png)
-*(Optional: Add a second screenshot showing the dashboard filtered to a specific game niche)*
+
 
 ---
 
