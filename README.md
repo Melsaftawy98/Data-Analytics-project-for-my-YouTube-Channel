@@ -45,7 +45,7 @@ Raw YouTube Studio exports contain summary rows, unpublished/unlisted test clips
 * **Title Keyword Word Cloud:** Visualizes top-performing title hooks weighted by total views.
 * **Multi-Page Deep Dive:** Includes performance breakdowns across content eras, video duration buckets, and CTR-vs-retention quadrant comparisons.
 
-![Filtered Niche View](pbi2.png)
+![Filtered Niche View](pb2.png)
 
 
 ---
