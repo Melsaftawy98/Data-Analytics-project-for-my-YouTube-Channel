@@ -4,7 +4,7 @@
 
 An end-to-end data analytics portfolio project analyzing multi-year YouTube creator performance data (**178.8K+ total views**, **2,287+ watch hours**, and **979.8K+ impressions**) to uncover content retention patterns, subscriber conversion drivers, and thumbnail CTR opportunities across gaming niches and video formats.
 
-![Dashboard Overview](pbi.png)
+![Dashboard Overview](pbi1.png)
 
 
 ---
