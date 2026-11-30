@@ -48,21 +48,6 @@ Raw YouTube Studio exports contain summary rows, unpublished/unlisted test clips
 ![Filtered Niche View](pb2.png)
 
 
----
-
-## Repository Structure
-```text
-├── data/
-│   └── youtube_cleaned_for_powerbi.csv   # Cleaned & feature-engineered dataset
-├── notebooks/
-│   └── youtube_cleaning.ipynb            # Google Colab Python ETL script
-├── dashboard/
-│   └── youtube_analytics.pbix            # Interactive Power BI report file
-├── images/
-│   ├── dashboard_overview.png            # Main dashboard screenshot
-│   └── dashboard_filtered.png            # Filtered view screenshot
-└── README.md
-```
 
 ---
 
